@@ -1,0 +1,9 @@
+{
+  "version": "0.1.35",
+  "platforms": {
+    "darwin-aarch64-integrated-browser": {
+      "url": "https://github.com/SCORE-NN/Selfmadee-Desktop-Releases/releases/download/apple-silicon-v0.1.35/Selfmadee_0.1.35_darwin-aarch64-integrated-browser.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVURjFUR1NnbktidnJ3ejE3WXV4cTh2REhPaE4rTVJGRzBDNXFyaktXbXo4ZWJxRzZ0MEtVeWVIRjk1c2xsR0NjME1WNktpeUhLSWFzQlozZHNjdDhtaW5vejdPWEhhd2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU1NDMxCWZpbGU6U2VsZm1hZGVlXzAuMS4zNV9kYXJ3aW4tYWFyY2g2NC1pbnRlZ3JhdGVkLWJyb3dzZXIuYXBwLnRhci5negowOGZZYkVmMEpYUzlGWG43a1docVpIL0M2VlhQNGxTdHNwNm1USHJFVUZESXg3SHEyaCtqbVpqV3FwWUl1a1NMOWZ2eGFiSE9RcWRlVkxpV0wycThBUT09Cg=="
+    }
+  }
+}
