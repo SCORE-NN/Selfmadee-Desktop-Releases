@@ -1,0 +1,22 @@
+name: Promote 0.1.35 Apple Silicon feed
+on:
+  push:
+    branches: [promote-0.1.35-feed]
+permissions:
+  contents: write
+jobs:
+  promote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check feed
+        run: python3 -c "import json; d=json.load(open('feed/latest.json')); assert d['version']=='0.1.35'; assert sorted(d['platforms'])==['darwin-aarch64','darwin-aarch64-integrated-browser']; print('feed ok')"
+      - name: Publish feed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          R: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh release upload apple-silicon-v0.1.35 feed/latest.json --repo "$R"
+          gh release edit apple-silicon-v0.1.35 --repo "$R" --prerelease=false --latest --notes "Selfmadee 0.1.35 for Apple Silicon Macs (M-series). Installed Apple Silicon apps update automatically. First install: download Selfmadee_0.1.35_Apple_Silicon.dmg and drag Selfmadee into Applications. Intel Macs and Windows: use Selfmadee 0.1.34 at https://github.com/SCORE-NN/Selfmadee-Desktop-Releases/releases/tag/v0.1.34"
+          gh release view --repo "$R" --json tagName,assets -q '.tagName, .assets[].name'
